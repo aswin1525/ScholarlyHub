@@ -1,0 +1,5 @@
+{
+  "name": "ScholarlyHub: Research Discovery",
+  "description": "A research discovery and reading platform that integrates arXiv and Google Scholar to provide a unified place for accessing, reading, and downloading academic e-prints and research articles. The platform works like a modern eBook portal but is specialized for research papers.",
+  "requestFramePermissions": []
+}

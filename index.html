@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ScholarlyHub: Research Discovery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'dark-bg': '#1a202c',
+              'dark-card': '#2d3748',
+              'dark-text': '#e2e8f0',
+              'light-bg': '#f7fafc',
+              'light-card': '#ffffff',
+              'light-text': '#2d3748',
+              'accent': '#4299e1',
+              'accent-hover': '#2b6cb0',
+            },
+            boxShadow: {
+              'glow-light': '0 0 15px rgba(66, 153, 225, 0.4)',
+              'glow-dark': '0 0 15px rgba(66, 153, 225, 0.6)',
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.21.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
